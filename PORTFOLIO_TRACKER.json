@@ -1,0 +1,21 @@
+{
+  "username": "barisA1",
+  "monthly_quota": 3,
+  "months": {
+    "2026-12": {
+      "completed": 1,
+      "quota": 3,
+      "projects": [
+        {
+          "slot": 1,
+          "name": "kepler-slingshot",
+          "category": "Oyun & Fizik Simülasyonu (Web Uygulaması)",
+          "description": "2D RK4 orbital mechanics slingshot puzzle game and N-body gravity sandbox in TypeScript & HTML5 Canvas.",
+          "url": "https://github.com/barisA1/kepler-slingshot",
+          "tech_stack": ["TypeScript", "HTML5 Canvas", "Web Audio API", "Vite", "Vitest"],
+          "created_at": "2026-12-14"
+        }
+      ]
+    }
+  }
+}

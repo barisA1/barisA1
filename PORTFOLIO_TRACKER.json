@@ -3,7 +3,7 @@
   "monthly_quota": 3,
   "months": {
     "2026-12": {
-      "completed": 2,
+      "completed": 3,
       "quota": 3,
       "projects": [
         {
@@ -23,6 +23,17 @@
           "url": "https://github.com/barisA1/evo-circuit",
           "demo_gif": "https://raw.githubusercontent.com/barisA1/evo-circuit/main/assets/demo.gif",
           "tech_stack": ["Python", "NumPy", "Pygame", "Pillow", "Pytest"],
+          "created_at": "2026-12-15"
+        },
+        {
+          "slot": 3,
+          "name": "terra-forge",
+          "category": "3D Gerçek Zamanlı Fizik Simülasyonu, Prosedürel Dünya Motoru & Yaratıcı Web Uygulaması",
+          "description": "Real-time 3D hydraulic erosion simulator, procedural biome terrain sculptor & custom GLSL world engine in Three.js and TypeScript.",
+          "url": "https://github.com/barisA1/terra-forge",
+          "live_url": "https://barisA1.github.io/terra-forge/",
+          "demo_gif": "https://raw.githubusercontent.com/barisA1/terra-forge/main/assets/demo.gif",
+          "tech_stack": ["TypeScript", "Three.js", "GLSL", "Vite", "Vitest", "Playwright"],
           "created_at": "2026-12-15"
         }
       ]
